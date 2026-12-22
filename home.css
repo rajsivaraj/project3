@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    /* background-image: url(photos/Optimus\ Prime\ 4K\ wallpaper.jpg); */
+    /* background-image: url(photos/luffy4.jpg); */
+    background-image: url(photos/jon\ snow.png);
+    background-size:cover;
+    background-repeat: no-repeat;
+    font-family:Arial, sans-serif;
+    /* background:#f2f2f2; */
+}
+
+/* Header */
+header{
+    /* background:#333; */
+    background-image: url(photos/anaa.jpg);
+    background-size:cover;
+    background-repeat: no-repeat;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    margin-bottom:10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: black;
+    background-color: white;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+/* Navigation */
+
+nav{
+    background:#444;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:rgb(255, 0, 106);
+}
+
+/* Main Layout */
+
+.container{
+    width:90%;
+    margin:20px auto;
+    display:flex;
+    gap:20px;
+}
+
+/* Left Content */
+
+.content{
+    border-radius: 15px;
+    box-shadow:0 2px 20px blue;
+    flex:3;
+     /* background-image: url(photos/download\ \(1\).jpg); */
+    /* background-image: url(photos/PS4\ BMW-M\ WALLPAPER.jpg); */
+    background-color: #0d1315a0;
+    background-size:cover;
+    color: #fefefe;
+    background-size: cover;
+    padding:20px;
+}
+
+.content h2{
+    margin-bottom:10px;
+}
+
+.content p{
+    margin-top: 10px;
+    margin-bottom:20px;
+}
+
+.content ul{
+    margin-top: 10px;
+    margin-left:20px;
+    margin-bottom:20px;
+}
+
+/* Sidebar */
+
+.sidebar{
+    border-radius: 20px;
+    box-shadow: 0 1px 20px rgb(0, 255, 51);
+    flex:1;
+    background:#e9e3e3ac;
+   
+    padding:20px;
+}
+
+.sidebar h3{
+    margin-bottom:10px;
+}
+
+.sidebar ul{
+    margin-left:20px;
+}
+
+.sidebar li{
+    margin-bottom:8px;
+}
+
+/* Footer */
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+
